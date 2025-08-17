@@ -68,3 +68,16 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+
+🧠 Inference
+
+Inference = the process of using a trained model to make predictions or generate outputs on new data.
+
+It is the opposite of training.
+
+Training = learning patterns from data (optimize weights).
+
+Inference = applying those learned patterns to unseen input.
