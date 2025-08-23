@@ -70,7 +70,7 @@ import { chatAPI } from '../services/api';
       // Reset form
       setSelectedFile(null);
       setJobDescription('');
-      setAnalysisResult(analysisResult.reply);
+      setAnalysisResult(analysisResult || analysisResult.reply);
 
       
     } catch (error) {
