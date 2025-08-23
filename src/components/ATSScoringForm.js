@@ -191,8 +191,8 @@ import { chatAPI } from '../services/api';
             <option value="mistralai/Mistral-7B-Instruct-v0.2">
               Mistral 7B Instruct
             </option>
-            <option value="gpt-4" disabled>
-              GPT (Coming Soon 🚀)
+            <option value="gpt-4o-mini">
+              GPT-4o-mini
             </option>
           </select>
         </div>
